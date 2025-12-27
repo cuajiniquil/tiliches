@@ -1,0 +1,402 @@
+[
+    {
+        "name": "1gen50",
+        "final_position": [
+            23,
+            26
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "2gen50",
+        "final_position": [
+            30,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "3gen50",
+        "final_position": [
+            39,
+            26
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "4gen50",
+        "final_position": [
+            39,
+            26
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "5gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "6gen50",
+        "final_position": [
+            39,
+            36
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "7gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "8gen50",
+        "final_position": [
+            34,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "9gen50",
+        "final_position": [
+            32,
+            35
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "10gen50",
+        "final_position": [
+            21,
+            29
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "11gen50",
+        "final_position": [
+            39,
+            32
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "12gen50",
+        "final_position": [
+            20,
+            20
+        ],
+        "fitness": 0.0
+    },
+    {
+        "name": "13gen50",
+        "final_position": [
+            26,
+            28
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "14gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "15gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "16gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "17gen50",
+        "final_position": [
+            31,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "18gen50",
+        "final_position": [
+            30,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "19gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "20gen50",
+        "final_position": [
+            33,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "21gen50",
+        "final_position": [
+            34,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "22gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "23gen50",
+        "final_position": [
+            39,
+            22
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "24gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "25gen50",
+        "final_position": [
+            29,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "26gen50",
+        "final_position": [
+            25,
+            29
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "27gen50",
+        "final_position": [
+            39,
+            22
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "28gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "29gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "30gen50",
+        "final_position": [
+            22,
+            38
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "31gen50",
+        "final_position": [
+            24,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "32gen50",
+        "final_position": [
+            39,
+            22
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "33gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "34gen50",
+        "final_position": [
+            20,
+            25
+        ],
+        "fitness": 0.0
+    },
+    {
+        "name": "35gen50",
+        "final_position": [
+            29,
+            32
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "36gen50",
+        "final_position": [
+            28,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "37gen50",
+        "final_position": [
+            39,
+            26
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "38gen50",
+        "final_position": [
+            29,
+            36
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "39gen50",
+        "final_position": [
+            23,
+            34
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "40gen50",
+        "final_position": [
+            33,
+            36
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "41gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "42gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "43gen50",
+        "final_position": [
+            39,
+            33
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "44gen50",
+        "final_position": [
+            24,
+            38
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "45gen50",
+        "final_position": [
+            39,
+            39
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "46gen50",
+        "final_position": [
+            39,
+            34
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "47gen50",
+        "final_position": [
+            39,
+            23
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "48gen50",
+        "final_position": [
+            39,
+            31
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "49gen50",
+        "final_position": [
+            24,
+            25
+        ],
+        "fitness": 1.0
+    },
+    {
+        "name": "50gen50",
+        "final_position": [
+            23,
+            39
+        ],
+        "fitness": 1.0
+    }
+]

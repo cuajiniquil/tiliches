@@ -1,2 +1,6 @@
 # tiliches
-basic evolutionary algorithm on python using the deap lib
+
+basic evolutionary algorithm visualizer on python.
+
+needs deap and PySide6 libs.
+
